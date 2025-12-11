@@ -1,10 +1,10 @@
-"""FSCV Window Generator - Concise version."""
+"""FSCV Window Generator """
 
 import os
 import numpy as np
 import pandas as pd
 
-# CONFIG
+# CONFIGURATION - CHANGE THIS TO MATCH YOUR FILES
 PLOT_DIR, LABELS_CSV = "All_Colour", "FSCV_Labels_Nov.csv"
 WINDOW_DIR, FSCV_HZ = "window_arrays", 10.0
 WINDOW_FRAMES, STRIDE = int(2.0 * FSCV_HZ), 5
