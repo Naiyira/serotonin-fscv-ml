@@ -1,4 +1,4 @@
-"""Extract features: balance → split 70/30 → train only."""
+"""Extract features then create balanced 70:30 split """
 
 import numpy as np
 import pandas as pd
